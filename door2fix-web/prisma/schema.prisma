@@ -1,0 +1,180 @@
+// Door2Fix Mobile — Prisma Schema
+// SQLite for local prototype → swap provider to "postgresql" for production
+// Updated: 2026-11-16
+
+datasource db {
+  provider = "sqlite"
+  url      = env("DATABASE_URL")
+}
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+// ─────────────────────────────────────────────
+// CATALOG LAYER
+// ─────────────────────────────────────────────
+
+model Brand {
+  id        String   @id @default(cuid())
+  name      String   @unique               // "Apple", "Samsung", "Vivo" …
+  slug      String   @unique               // "apple", "samsung", "vivo" …
+  logoUrl   String?                        // Public path to SVG/WebP brand logo
+  isActive  Boolean  @default(true)
+  order     Int      @default(0)           // Display priority (1 = first)
+  models    Model[]
+  createdAt DateTime @default(now())
+
+  @@map("brands")
+}
+
+model Model {
+  id          String       @id @default(cuid())
+  brandId     String
+  brand       Brand        @relation(fields: [brandId], references: [id], onDelete: Cascade)
+  name        String                        // "iPhone 15 Pro Max"
+  slug        String       @unique          // "apple-iphone-15-pro-max"
+  series      String?                       // "iPhone 15", "Galaxy S", etc.
+  imageUrl    String?
+  isActive    Boolean      @default(true)
+  repairParts RepairPart[]
+  createdAt   DateTime     @default(now())
+
+  @@index([brandId, name])
+  @@map("models")
+}
+
+model RepairCategory {
+  id          String       @id @default(cuid())
+  name        String       @unique          // "Screen", "Battery", "Charging Jack"
+  code        String       @unique          // "SCREEN", "BATTERY", "CHARGING_JACK"
+  iconName    String?                       // Lucide icon name e.g. "smartphone"
+  description String?
+  typicalMins Int          @default(30)     // Expected repair duration in minutes
+  isDoorstep  Boolean      @default(true)   // Can this be done at the customer's door?
+  parts       RepairPart[]
+
+  @@map("repair_categories")
+}
+
+model RepairPart {
+  id           String         @id @default(cuid())
+  modelId      String
+  model        Model          @relation(fields: [modelId], references: [id], onDelete: Cascade)
+  categoryId   String
+  category     RepairCategory @relation(fields: [categoryId], references: [id], onDelete: Cascade)
+
+  partName     String
+  // Quality tiers — NEVER use "original" or "genuine"
+  // Valid values: "Door2Fix Premium" | "Local AMOLED" | "Local Incell"
+  //               "Door2Fix Battery" | "Local Battery" | "Standard"
+  qualityTier  String
+
+  offerPrice   Float
+  mrp          Float?
+
+  // Warranty policy (days):
+  //   Door2Fix Premium display → 30
+  //   Local AMOLED / Local Incell → 0
+  //   Door2Fix Battery → 180
+  //   Local Battery → 90
+  //   Standard / others → 0
+  warrantyDays Int            @default(0)
+  warrantyText String?        // "1 Month Warranty" | "6 Months Warranty" | "No Warranty"
+
+  isAvailable  Boolean        @default(true)
+  orderItems   OrderItem[]
+
+  @@index([modelId, categoryId])
+  @@map("repair_parts")
+}
+
+// ─────────────────────────────────────────────
+// OPERATIONS LAYER
+// ─────────────────────────────────────────────
+
+model Technician {
+  id          String   @id @default(cuid())
+  fullName    String
+  mobile      String   @unique
+  serviceArea String   // "Ahmedabad East" | "Ahmedabad West" | "Gandhinagar"
+  skills      String   // JSON-encoded array of RepairCategory codes
+  isActive    Boolean  @default(true)
+  dailyMaxJobs Int     @default(6)
+  orders      Order[]
+  createdAt   DateTime @default(now())
+
+  @@map("technicians")
+}
+
+model Order {
+  id             String  @id @default(cuid())
+  referenceId    String  @unique   // "D2F-20261116-8921"
+
+  // Customer
+  customerName   String
+  customerMobile String
+  customerEmail  String?
+
+  // Locality & Appointment
+  locality       String            // "Vastrapur" | "CTM" | "Satellite" …
+  pincode        String
+  address        String
+  landmark       String?
+  scheduledDate  DateTime
+  scheduledSlot  String            // "10:00 AM - 12:00 PM"
+  problemNotes   String?
+
+  // Financials — price snapshot (never re-read from client)
+  partsSubtotal  Float
+  visitFee       Float   @default(100.0)   // ₹100 — always added, mandatory
+  totalAmount    Float
+  // ₹350 inspection fee — only charged if customer declines after technician arrives
+  inspectionFee  Float   @default(350.0)
+
+  // Order lifecycle status machine
+  // REQUEST_RECEIVED → CONFIRMED → TECHNICIAN_ASSIGNED
+  //   → OUT_FOR_REPAIR → REPAIR_IN_PROGRESS → REPAIR_COMPLETED
+  //   → CANCELLED
+  status         String  @default("REQUEST_RECEIVED")
+
+  technicianId   String?
+  technician     Technician?         @relation(fields: [technicianId], references: [id])
+
+  items          OrderItem[]
+  statusHistory  OrderStatusHistory[]
+  createdAt      DateTime            @default(now())
+  updatedAt      DateTime            @updatedAt
+
+  @@index([customerMobile, status])
+  @@index([referenceId])
+  @@map("orders")
+}
+
+model OrderItem {
+  id       String     @id @default(cuid())
+  orderId  String
+  order    Order      @relation(fields: [orderId], references: [id], onDelete: Cascade)
+  partId   String
+  part     RepairPart @relation(fields: [partId], references: [id])
+
+  // Frozen snapshots — price/tier at time of booking, immune to future price changes
+  partName String
+  tier     String
+  price    Float
+  warranty String?
+
+  @@map("order_items")
+}
+
+model OrderStatusHistory {
+  id        String   @id @default(cuid())
+  orderId   String
+  order     Order    @relation(fields: [orderId], references: [id], onDelete: Cascade)
+  status    String
+  notes     String?
+  actor     String   @default("SYSTEM")  // "SYSTEM" | "ADMIN" | "TECHNICIAN"
+  timestamp DateTime @default(now())
+
+  @@map("order_status_history")
+}

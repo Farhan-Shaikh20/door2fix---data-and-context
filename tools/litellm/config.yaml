@@ -1,0 +1,52 @@
+# LiteLLM Proxy Configuration for Door2Fix Mobile
+# Provides Automatic Model Failover, Load Balancing & Zero Downtime
+
+model_list:
+  # Primary Group: Fast Coding & General Assistant
+  - model_name: door2fix-smart
+    litellm_params:
+      model: gemini/gemini-2.5-flash
+      api_key: os.environ/GEMINI_API_KEY
+    model_info:
+      tier: primary
+
+  - model_name: door2fix-smart
+    litellm_params:
+      model: deepseek/deepseek-chat
+      api_key: os.environ/DEEPSEEK_API_KEY
+    model_info:
+      tier: fallback-1
+
+  - model_name: door2fix-smart
+    litellm_params:
+      model: groq/llama-3.3-70b-versatile
+      api_key: os.environ/GROQ_API_KEY
+    model_info:
+      tier: fallback-2
+
+  - model_name: door2fix-smart
+    litellm_params:
+      model: openai/gpt-4o-mini
+      api_key: os.environ/OPENAI_API_KEY
+    model_info:
+      tier: fallback-3
+
+  # FreeLLMAPI / OmniRoute Custom Local Endpoint integration
+  - model_name: door2fix-free-router
+    litellm_params:
+      model: openai/custom-model
+      api_base: "http://localhost:3000/v1"
+      api_key: "dummy-key"
+
+router_settings:
+  routing_strategy: latency-based-routing
+  fallbacks:
+    - door2fix-smart: ["door2fix-smart", "door2fix-free-router"]
+  num_retries: 3
+  retry_after: 1
+  timeout: 60
+  allowed_fails: 2
+  cooldown_time: 120 # Cool down rate-limited model for 2 minutes before retrying
+
+general_settings:
+  master_key: sk-door2fix-local-proxy

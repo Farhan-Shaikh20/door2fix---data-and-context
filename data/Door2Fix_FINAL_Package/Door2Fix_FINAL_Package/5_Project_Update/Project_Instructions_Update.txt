@@ -1,0 +1,24 @@
+PROJECT INSTRUCTIONS UPDATE (for "important-instructions for ai.txt")
+Replace the matching lines in section 2 so every future chat starts with the correct facts. Date of change: 7 Nov 2026.
+
+1) In "BUSINESS CONTEXT", replace the working-hours line with:
+**Working hours:** 10 AM-7 PM (confirmed by owner, 1 Nov 2026). Sunday and holiday timing: not confirmed.
+
+2) Replace the whole "Pricing and policies - CRITICAL" block with:
+### Pricing and policies - FINAL (effective 1 Nov 2026)
+Source of truth: "Door2Fix Customer Knowledge Base v2" (Door2Fix_Knowledge_Base_v2.pdf). It already contains the final, corrected price list. The old rule "handwritten corrections on the right side win" is retired; do not use the old D2F price list PDF or "final price list.pdf" photographs.
+- Visit charge: Rs 100 fixed for nearby area (up to about 5 km), applies even when the repair is done with Door2Fix.
+- If the customer does not get the repair done with Door2Fix after the technician checks the phone: extra Rs 350 inspection charge. If repaired by Door2Fix, the Rs 350 is Rs 0.
+- About 5-10 km: team confirms the exact charge. Beyond about 10 km: all charges Rs 50 or more higher, team confirms.
+- The old "Rs 100-250 workshop-transfer charge" and "no visit charge on site" rules are cancelled.
+- Workshop: technician explains why, phone leaves only with customer's permission, any charge told first and confirmed by the team.
+- Warranty: Display Premium 1 month; Local AMOLED and Local Incell none; Local Battery 3 months; Door2Fix Battery 6 months; all other parts none. Only for confirmed manufacturing defects of parts replaced by Door2Fix; needs original bill and technician inspection; no promise of replacement or refund.
+- Payment: cash, UPI, QR and other online methods, taken after the repair is done.
+- Not in the price list (team confirms, never quote): iPhone 15 Plus display, iPhone 17-series battery, iPhone 11 and older, Android and other brands, iPad, MacBook, motherboard or water-damage work. The Android/iPad/MacBook price list is not made yet.
+- Never call a part original or genuine.
+Still unconfirmed: serviceable area list and PIN codes, Sunday/holiday timing, exact 5-10 km and 10 km+ amounts, cancellation/reschedule/refund rules, repair time, bill/GST format.
+
+3) In "Existing Meta Business Agent", add:
+Agent knowledge should be only Door2Fix_Knowledge_Base_v2.pdf. Instructions are the 4-part prompt set (Prompt_1 to Prompt_4). Remove faq 75.pdf, the old D2F-final-doc, the chat export and the old "final price list.pdf" if still uploaded.
+
+4) In the Project docs list, the consolidated reference is now: Door2Fix_Master_Document_FINAL_v2.0.

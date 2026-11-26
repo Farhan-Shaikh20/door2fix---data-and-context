@@ -1,0 +1,288 @@
+﻿model,repair,option,price_inr,status,warranty
+iPhone 13,display,Door2Fix Premium,10000,listed,1 month
+iPhone 13,display,Local AMOLED,7700,listed,none
+iPhone 13,display,Local Incell,5000,listed,none
+iPhone 13 Pro,display,Door2Fix Premium,10500,listed,1 month
+iPhone 13 Pro,display,Local AMOLED,8400,listed,none
+iPhone 13 Pro,display,Local Incell,5250,listed,none
+iPhone 13 Pro Max,display,Door2Fix Premium,11000,listed,1 month
+iPhone 13 Pro Max,display,Local AMOLED,8400,listed,none
+iPhone 13 Pro Max,display,Local Incell,5500,listed,none
+iPhone 14,display,Door2Fix Premium,11600,listed,1 month
+iPhone 14,display,Local AMOLED,9000,listed,none
+iPhone 14,display,Local Incell,5500,listed,none
+iPhone 14 Plus,display,Door2Fix Premium,12000,listed,1 month
+iPhone 14 Plus,display,Local AMOLED,9000,listed,none
+iPhone 14 Plus,display,Local Incell,5500,listed,none
+iPhone 14 Pro,display,Door2Fix Premium,12200,listed,1 month
+iPhone 14 Pro,display,Local AMOLED,8200,listed,none
+iPhone 14 Pro,display,Local Incell,5600,listed,none
+iPhone 14 Pro Max,display,Door2Fix Premium,12800,listed,1 month
+iPhone 14 Pro Max,display,Local AMOLED,8800,listed,none
+iPhone 14 Pro Max,display,Local Incell,5800,listed,none
+iPhone 15,display,Door2Fix Premium,13500,listed,1 month
+iPhone 15,display,Local AMOLED,9500,listed,none
+iPhone 15,display,Local Incell,5750,listed,none
+iPhone 15 Pro,display,Door2Fix Premium,14200,listed,1 month
+iPhone 15 Pro,display,Local AMOLED,10200,listed,none
+iPhone 15 Pro,display,Local Incell,5500,listed,none
+iPhone 15 Pro Max,display,Door2Fix Premium,14200,listed,1 month
+iPhone 15 Pro Max,display,Local AMOLED,10200,listed,none
+iPhone 15 Pro Max,display,Local Incell,5400,listed,none
+iPhone 16,display,Door2Fix Premium,14200,listed,1 month
+iPhone 16,display,Local AMOLED,10200,listed,none
+iPhone 16,display,Local Incell,5400,listed,none
+iPhone 16 Plus,display,Door2Fix Premium,14200,listed,1 month
+iPhone 16 Plus,display,Local AMOLED,10200,listed,none
+iPhone 16 Plus,display,Local Incell,5400,listed,none
+iPhone 16 Pro,display,Door2Fix Premium,14200,listed,1 month
+iPhone 16 Pro,display,Local AMOLED,10200,listed,none
+iPhone 16 Pro,display,Local Incell,5400,listed,none
+iPhone 16 Pro Max,display,Door2Fix Premium,14200,listed,1 month
+iPhone 16 Pro Max,display,Local AMOLED,10200,listed,none
+iPhone 16 Pro Max,display,Local Incell,5400,listed,none
+iPhone 17,display,Door2Fix Premium,18200,listed,1 month
+iPhone 17,display,Local AMOLED,14200,listed,none
+iPhone 17,display,Local Incell,9100,listed,none
+iPhone 17 Pro,display,Door2Fix Premium,19100,listed,1 month
+iPhone 17 Pro,display,Local AMOLED,15100,listed,none
+iPhone 17 Pro,display,Local Incell,9550,listed,none
+iPhone 17 Pro Max,display,Door2Fix Premium,20000,listed,1 month
+iPhone 17 Pro Max,display,Local AMOLED,16000,listed,none
+iPhone 17 Pro Max,display,Local Incell,10000,listed,none
+iPhone 15 Plus,display,all options,,team_confirm,
+iPhone 13,battery,Local Battery,3299,listed,3 months
+iPhone 13,battery,Door2Fix Battery,4299,listed,6 months
+iPhone 13 Pro,battery,Local Battery,3499,listed,3 months
+iPhone 13 Pro,battery,Door2Fix Battery,4499,listed,6 months
+iPhone 13 Pro Max,battery,Local Battery,3599,listed,3 months
+iPhone 13 Pro Max,battery,Door2Fix Battery,4599,listed,6 months
+iPhone 14,battery,Local Battery,3499,listed,3 months
+iPhone 14,battery,Door2Fix Battery,3599,listed,6 months
+iPhone 14 Pro,battery,Local Battery,3699,listed,3 months
+iPhone 14 Pro,battery,Door2Fix Battery,4699,listed,6 months
+iPhone 14 Pro Max,battery,Local Battery,3799,listed,3 months
+iPhone 14 Pro Max,battery,Door2Fix Battery,4799,listed,6 months
+iPhone 15,battery,Local Battery,3599,listed,3 months
+iPhone 15,battery,Door2Fix Battery,4699,listed,6 months
+iPhone 15 Plus,battery,Local Battery,3699,listed,3 months
+iPhone 15 Plus,battery,Door2Fix Battery,4699,listed,6 months
+iPhone 15 Pro,battery,Local Battery,4000,listed,3 months
+iPhone 15 Pro,battery,Door2Fix Battery,5000,listed,6 months
+iPhone 15 Pro Max,battery,Local Battery,4500,listed,3 months
+iPhone 15 Pro Max,battery,Door2Fix Battery,5500,listed,6 months
+iPhone 16,battery,Local Battery,4700,listed,3 months
+iPhone 16,battery,Door2Fix Battery,5700,listed,6 months
+iPhone 16 Plus,battery,Local Battery,4800,listed,3 months
+iPhone 16 Plus,battery,Door2Fix Battery,5800,listed,6 months
+iPhone 16 Pro,battery,Local Battery,4900,listed,3 months
+iPhone 16 Pro,battery,Door2Fix Battery,5900,listed,6 months
+iPhone 16 Pro Max,battery,Local Battery,5000,listed,3 months
+iPhone 16 Pro Max,battery,Door2Fix Battery,6000,listed,6 months
+iPhone 17,battery,Local Battery,,team_confirm,3 months
+iPhone 17,battery,Door2Fix Battery,,team_confirm,6 months
+iPhone 17 Pro,battery,Local Battery,,team_confirm,3 months
+iPhone 17 Pro,battery,Door2Fix Battery,,team_confirm,6 months
+iPhone 17 Pro Max,battery,Local Battery,,team_confirm,3 months
+iPhone 17 Pro Max,battery,Door2Fix Battery,,team_confirm,6 months
+iPhone 13,back glass,Door2Fix Premium,3500,listed,none
+iPhone 13,back glass,Local Market,2500,listed,none
+iPhone 13 Pro,back glass,Door2Fix Premium,4000,listed,none
+iPhone 13 Pro,back glass,Local Market,3000,listed,none
+iPhone 13 Pro Max,back glass,Door2Fix Premium,4500,listed,none
+iPhone 13 Pro Max,back glass,Local Market,3500,listed,none
+iPhone 14,back glass,Door2Fix Premium,4000,listed,none
+iPhone 14,back glass,Local Market,3000,listed,none
+iPhone 14 Plus,back glass,Door2Fix Premium,4500,listed,none
+iPhone 14 Plus,back glass,Local Market,3500,listed,none
+iPhone 14 Pro,back glass,Door2Fix Premium,4500,listed,none
+iPhone 14 Pro,back glass,Local Market,3500,listed,none
+iPhone 14 Pro Max,back glass,Door2Fix Premium,5000,listed,none
+iPhone 14 Pro Max,back glass,Local Market,4000,listed,none
+iPhone 15,back glass,Door2Fix Premium,4500,listed,none
+iPhone 15,back glass,Local Market,3500,listed,none
+iPhone 15 Plus,back glass,Door2Fix Premium,5000,listed,none
+iPhone 15 Plus,back glass,Local Market,4000,listed,none
+iPhone 15 Pro,back glass,Door2Fix Premium,5500,listed,none
+iPhone 15 Pro,back glass,Local Market,4500,listed,none
+iPhone 15 Pro Max,back glass,Door2Fix Premium,6000,listed,none
+iPhone 15 Pro Max,back glass,Local Market,5000,listed,none
+iPhone 16,back glass,Door2Fix Premium,5500,listed,none
+iPhone 16,back glass,Local Market,4500,listed,none
+iPhone 16 Plus,back glass,Door2Fix Premium,6000,listed,none
+iPhone 16 Plus,back glass,Local Market,5000,listed,none
+iPhone 16 Pro,back glass,Door2Fix Premium,6000,listed,none
+iPhone 16 Pro,back glass,Local Market,5000,listed,none
+iPhone 16 Pro Max,back glass,Door2Fix Premium,6500,listed,none
+iPhone 16 Pro Max,back glass,Local Market,5500,listed,none
+iPhone 17,back glass,Door2Fix Premium,6000,listed,none
+iPhone 17,back glass,Local Market,5000,listed,none
+iPhone 17 Pro,back glass,Door2Fix Premium,6500,listed,none
+iPhone 17 Pro,back glass,Local Market,5500,listed,none
+iPhone 17 Pro Max,back glass,Door2Fix Premium,7000,listed,none
+iPhone 17 Pro Max,back glass,Local Market,6000,listed,none
+iPhone 13,back housing,single rate,6500,listed,none
+iPhone 13 Pro,back housing,single rate,7000,listed,none
+iPhone 13 Pro Max,back housing,single rate,7500,listed,none
+iPhone 14,back housing,single rate,8000,listed,none
+iPhone 14 Plus,back housing,single rate,8500,listed,none
+iPhone 14 Pro,back housing,single rate,9000,listed,none
+iPhone 14 Pro Max,back housing,single rate,9500,listed,none
+iPhone 15,back housing,single rate,10000,listed,none
+iPhone 15 Plus,back housing,single rate,10500,listed,none
+iPhone 15 Pro,back housing,single rate,11000,listed,none
+iPhone 15 Pro Max,back housing,single rate,11500,listed,none
+iPhone 16,back housing,single rate,12000,listed,none
+iPhone 16 Plus,back housing,single rate,12500,listed,none
+iPhone 16 Pro,back housing,single rate,13000,listed,none
+iPhone 16 Pro Max,back housing,single rate,13500,listed,none
+iPhone 17,back housing,single rate,14000,listed,none
+iPhone 17 Pro,back housing,single rate,14500,listed,none
+iPhone 17 Pro Max,back housing,single rate,15000,listed,none
+iPhone 13,camera lens,single rate,500,listed,none
+iPhone 13,side button,single rate,1500,listed,none
+iPhone 13,SIM tray,single rate,300,listed,none
+iPhone 13 Pro,camera lens,single rate,550,listed,none
+iPhone 13 Pro,side button,single rate,1800,listed,none
+iPhone 13 Pro,SIM tray,single rate,350,listed,none
+iPhone 13 Pro Max,camera lens,single rate,600,listed,none
+iPhone 13 Pro Max,side button,single rate,2100,listed,none
+iPhone 13 Pro Max,SIM tray,single rate,400,listed,none
+iPhone 14,camera lens,single rate,650,listed,none
+iPhone 14,side button,single rate,2400,listed,none
+iPhone 14,SIM tray,single rate,450,listed,none
+iPhone 14 Plus,camera lens,single rate,700,listed,none
+iPhone 14 Plus,side button,single rate,2700,listed,none
+iPhone 14 Plus,SIM tray,single rate,500,listed,none
+iPhone 14 Pro,camera lens,single rate,750,listed,none
+iPhone 14 Pro,side button,single rate,3000,listed,none
+iPhone 14 Pro,SIM tray,single rate,550,listed,none
+iPhone 14 Pro Max,camera lens,single rate,800,listed,none
+iPhone 14 Pro Max,side button,single rate,3300,listed,none
+iPhone 14 Pro Max,SIM tray,single rate,600,listed,none
+iPhone 15,camera lens,single rate,850,listed,none
+iPhone 15,side button,single rate,3600,listed,none
+iPhone 15,SIM tray,single rate,650,listed,none
+iPhone 15 Plus,camera lens,single rate,900,listed,none
+iPhone 15 Plus,side button,single rate,3900,listed,none
+iPhone 15 Plus,SIM tray,single rate,700,listed,none
+iPhone 15 Pro,camera lens,single rate,950,listed,none
+iPhone 15 Pro,side button,single rate,4200,listed,none
+iPhone 15 Pro,SIM tray,single rate,750,listed,none
+iPhone 15 Pro Max,camera lens,single rate,1000,listed,none
+iPhone 15 Pro Max,side button,single rate,4500,listed,none
+iPhone 15 Pro Max,SIM tray,single rate,800,listed,none
+iPhone 16,camera lens,single rate,1050,listed,none
+iPhone 16,side button,single rate,4800,listed,none
+iPhone 16,SIM tray,single rate,850,listed,none
+iPhone 16 Plus,camera lens,single rate,1100,listed,none
+iPhone 16 Plus,side button,single rate,5100,listed,none
+iPhone 16 Plus,SIM tray,single rate,900,listed,none
+iPhone 16 Pro,camera lens,single rate,1150,listed,none
+iPhone 16 Pro,side button,single rate,5400,listed,none
+iPhone 16 Pro,SIM tray,single rate,950,listed,none
+iPhone 16 Pro Max,camera lens,single rate,1200,listed,none
+iPhone 16 Pro Max,side button,single rate,5700,listed,none
+iPhone 16 Pro Max,SIM tray,single rate,1000,listed,none
+iPhone 17,camera lens,single rate,1250,listed,none
+iPhone 17,side button,single rate,6000,listed,none
+iPhone 17,SIM tray,single rate,1050,listed,none
+iPhone 17 Pro,camera lens,single rate,1300,listed,none
+iPhone 17 Pro,side button,single rate,6300,listed,none
+iPhone 17 Pro,SIM tray,single rate,1100,listed,none
+iPhone 17 Pro Max,camera lens,single rate,1350,listed,none
+iPhone 17 Pro Max,side button,single rate,6600,listed,none
+iPhone 17 Pro Max,SIM tray,single rate,1150,listed,none
+iPhone 13,ringer,single rate,2500,listed,none
+iPhone 13,ear speaker,single rate,2300,listed,none
+iPhone 13 Pro,ringer,single rate,2530,listed,none
+iPhone 13 Pro,ear speaker,single rate,2500,listed,none
+iPhone 13 Pro Max,ringer,single rate,2560,listed,none
+iPhone 13 Pro Max,ear speaker,single rate,2700,listed,none
+iPhone 14,ringer,single rate,2590,listed,none
+iPhone 14,ear speaker,single rate,2200,listed,none
+iPhone 14 Plus,ringer,single rate,2620,listed,none
+iPhone 14 Plus,ear speaker,single rate,2300,listed,none
+iPhone 14 Pro,ringer,single rate,2650,listed,none
+iPhone 14 Pro,ear speaker,single rate,2400,listed,none
+iPhone 14 Pro Max,ringer,single rate,2680,listed,none
+iPhone 14 Pro Max,ear speaker,single rate,2500,listed,none
+iPhone 15,ringer,single rate,2710,listed,none
+iPhone 15,ear speaker,single rate,2500,listed,none
+iPhone 15 Plus,ringer,single rate,2740,listed,none
+iPhone 15 Plus,ear speaker,single rate,2600,listed,none
+iPhone 15 Pro,ringer,single rate,2770,listed,none
+iPhone 15 Pro,ear speaker,single rate,2800,listed,none
+iPhone 15 Pro Max,ringer,single rate,2800,listed,none
+iPhone 15 Pro Max,ear speaker,single rate,3000,listed,none
+iPhone 16,ringer,single rate,2830,listed,none
+iPhone 16,ear speaker,single rate,3000,listed,none
+iPhone 16 Plus,ringer,single rate,2860,listed,none
+iPhone 16 Plus,ear speaker,single rate,3100,listed,none
+iPhone 16 Pro,ringer,single rate,2890,listed,none
+iPhone 16 Pro,ear speaker,single rate,3300,listed,none
+iPhone 16 Pro Max,ringer,single rate,2920,listed,none
+iPhone 16 Pro Max,ear speaker,single rate,3500,listed,none
+iPhone 17,ringer,single rate,2950,listed,none
+iPhone 17,ear speaker,single rate,3500,listed,none
+iPhone 17 Pro,ringer,single rate,2980,listed,none
+iPhone 17 Pro,ear speaker,single rate,3700,listed,none
+iPhone 17 Pro Max,ringer,single rate,3010,listed,none
+iPhone 17 Pro Max,ear speaker,single rate,3800,listed,none
+iPhone 13,microphone repair,quality parts,3000,listed,none
+iPhone 13,charging socket repair,quality parts,3200,listed,none
+iPhone 13 Pro,microphone repair,quality parts,3000,listed,none
+iPhone 13 Pro,charging socket repair,quality parts,3200,listed,none
+iPhone 13 Pro Max,microphone repair,quality parts,3000,listed,none
+iPhone 13 Pro Max,charging socket repair,quality parts,3200,listed,none
+iPhone 14,microphone repair,quality parts,3000,listed,none
+iPhone 14,charging socket repair,quality parts,3200,listed,none
+iPhone 14 Plus,microphone repair,quality parts,3200,listed,none
+iPhone 14 Plus,charging socket repair,quality parts,3200,listed,none
+iPhone 14 Pro,microphone repair,quality parts,3300,listed,none
+iPhone 14 Pro,charging socket repair,quality parts,3300,listed,none
+iPhone 14 Pro Max,microphone repair,quality parts,3500,listed,none
+iPhone 14 Pro Max,charging socket repair,quality parts,3500,listed,none
+iPhone 15,microphone repair,quality parts,3500,listed,none
+iPhone 15,charging socket repair,quality parts,3500,listed,none
+iPhone 15 Plus,microphone repair,quality parts,3700,listed,none
+iPhone 15 Plus,charging socket repair,quality parts,3700,listed,none
+iPhone 15 Pro,microphone repair,quality parts,3900,listed,none
+iPhone 15 Pro,charging socket repair,quality parts,3900,listed,none
+iPhone 15 Pro Max,microphone repair,quality parts,4000,listed,none
+iPhone 15 Pro Max,charging socket repair,quality parts,4000,listed,none
+iPhone 16,microphone repair,quality parts,4000,listed,none
+iPhone 16,charging socket repair,quality parts,4000,listed,none
+iPhone 16 Plus,microphone repair,quality parts,4200,listed,none
+iPhone 16 Plus,charging socket repair,quality parts,4200,listed,none
+iPhone 16 Pro,microphone repair,quality parts,4400,listed,none
+iPhone 16 Pro,charging socket repair,quality parts,4400,listed,none
+iPhone 16 Pro Max,microphone repair,quality parts,4500,listed,none
+iPhone 16 Pro Max,charging socket repair,quality parts,4500,listed,none
+iPhone 17,microphone repair,quality parts,4000,listed,none
+iPhone 17,charging socket repair,quality parts,4000,listed,none
+iPhone 17 Pro,microphone repair,quality parts,4200,listed,none
+iPhone 17 Pro,charging socket repair,quality parts,4200,listed,none
+iPhone 17 Pro Max,microphone repair,quality parts,4500,listed,none
+iPhone 17 Pro Max,charging socket repair,quality parts,4500,listed,none
+iPhone 12,camera repair,quality parts,5500,listed,none
+iPhone 12 Pro,camera repair,quality parts,6000,listed,none
+iPhone 12 Pro Max,camera repair,quality parts,6500,listed,none
+iPhone 13,camera repair,quality parts,6000,listed,none
+iPhone 13 Pro,camera repair,quality parts,6500,listed,none
+iPhone 13 Pro Max,camera repair,quality parts,7000,listed,none
+iPhone 14,camera repair,quality parts,7500,listed,none
+iPhone 14 Plus,camera repair,quality parts,8000,listed,none
+iPhone 14 Pro,camera repair,quality parts,8500,listed,none
+iPhone 14 Pro Max,camera repair,quality parts,9000,listed,none
+iPhone 15,camera repair,quality parts,8000,listed,none
+iPhone 15 Plus,camera repair,quality parts,8500,listed,none
+iPhone 15 Pro,camera repair,quality parts,9000,listed,none
+iPhone 15 Pro Max,camera repair,quality parts,9500,listed,none
+iPhone 16,camera repair,quality parts,9000,listed,none
+iPhone 16 Plus,camera repair,quality parts,9500,listed,none
+iPhone 16 Pro,camera repair,quality parts,10000,listed,none
+iPhone 16 Pro Max,camera repair,quality parts,10500,listed,none
+iPhone 17,camera repair,quality parts,14000,listed,none
+iPhone 17 Pro,camera repair,quality parts,14500,listed,none
+iPhone 17 Pro Max,camera repair,quality parts,15000,listed,none
