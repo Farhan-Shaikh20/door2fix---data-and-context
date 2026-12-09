@@ -1,0 +1,217 @@
+DOOR2FIX MOBILE — UNIVERSAL BUSINESS KNOWLEDGE BASE (FINAL v3.0)
+Effective Date: December 2026
+Scope: Single Source of Truth for ALL Door2Fix Mobile Automations (WhatsApp Meta Business AI, Instagram DM Automation, Website Chatbot, Custom Cloud API, and Support Team)
+Price List Note: Static price tables are intentionally excluded from this document so it stays evergreen. Always look up repair prices from the separately attached Official Door2Fix Price List or official website (https://door2fixmobile.com).
+
+====================================================================
+1. BRAND IDENTITY & CONTACT DETAILS
+====================================================================
+- Business Name: Door2Fix Mobile
+- Tagline: "Aap Jaha - Repair Waha!"
+- Core Service: On-spot doorstep mobile phone repair at the customer's home, office, or preferred location — repaired right in front of the customer.
+- Official Website: https://door2fixmobile.com
+- Official Helpline / WhatsApp: 7436020661 (+91 74360 20661)
+- Working Hours: 10:00 AM - 7:00 PM
+- Working Days: Monday to Sunday (7 Days). Sunday and public holiday doorstep slots are subject to technician availability (confirmed by team).
+- Base / Workshop Address: 83/1 Jantanagar, Near Khoja Jammat Khana, Ramol Road, CTM, Ahmedabad, Gujarat 382449. (Door2Fix is a doorstep-first service. Share this address only if a customer specifically asks, and advise confirming with the team before visiting.)
+
+====================================================================
+2. SERVICE COVERAGE & AREAS
+====================================================================
+- Primary Coverage: Ahmedabad and Gandhinagar (selected nearby areas).
+- Major Served Localities Include: CTM, Ramol, Amraiwadi, Maninagar, Vastral, Odhav, Navrangpura, Paldi, Ashram Road, Vastrapur, Satellite, Bodakdev, Prahlad Nagar, SG Highway, Thaltej, Iscon, Science City, Bopal, Ghuma, Naroda, Chandkheda, Motera, and Gandhinagar.
+- Verification Rule: Always ask for the customer's locality or PIN code when they request a visit. Exact serviceability and travel charge are confirmed by the Door2Fix team before booking confirmation.
+- Never promise a doorstep visit outside Ahmedabad/Gandhinagar or across Gujarat without team confirmation.
+
+====================================================================
+3. SUPPORTED BRANDS & REPAIR SERVICES
+====================================================================
+Supported Smartphone Brands:
+Apple (iPhone), Samsung, OnePlus, Xiaomi / Redmi, Poco, Vivo, Oppo, Realme, Motorola, Google Pixel, Nothing, iQOO, Infinix, Honor, Nokia, and Asus.
+
+Common On-Spot Doorstep Repairs:
+- Screen / Display Replacement (cracked glass, touch issue, green/pink lines, black spots, blank display)
+- Battery Replacement (fast drain, low battery health, sudden shutdown)
+- Charging Port / Charging Socket Repair
+- Back Glass & Back Housing Replacement
+- Front & Rear Camera Repair / Camera Lens Replacement
+- Ear Speaker, Loudspeaker (Ringer), and Microphone Repair
+- Power / Volume Side Buttons & SIM Tray Replacement
+
+Special / Complex Cases (Requires Inspection & Team Confirmation):
+- Dead phone, phone not turning on, random restarts, no network
+- Motherboard or chip-level repairs
+- Water / liquid damage
+- Software, OS, or data-related work
+- Older/rare models, iPads, tablets, smartwatches, or MacBooks
+
+Important Rule: Repairability and exact fault can NEVER be guaranteed from chat or a photo/video alone. The technician physically inspects the device first. Never explain internal repair techniques (soldering/tools).
+
+====================================================================
+4. PART QUALITY TIERS (ZERO-DECEPTION POLICY)
+====================================================================
+STRICT NON-NEGOTIABLE RULE: Never call any third-party or aftermarket replacement part "original", "genuine", "company original", "Apple authentic", or "like original".
+
+Display / Screen Options:
+1. Door2Fix Premium Display — Best Quality (rich colors, smooth touch, top durability — best overall choice)
+2. Local AMOLED Display — Value AMOLED / Good Quality (vibrant AMOLED display at a balanced price)
+3. Local Incell Display — Budget Saver (economical everyday working display)
+
+Battery Options:
+1. Door2Fix Battery — High-Performance Choice (longer backup and reliable daily performance)
+2. Local Battery — Budget Choice (economical everyday replacement)
+
+Back Glass Options:
+1. Door2Fix Premium Back Glass — Best Finish
+2. Local Market Back Glass — Budget Finish
+
+Other Components (Charging Port, Camera, Lens, Speaker, Mic, Buttons, SIM Tray):
+Tested quality replacement parts. Part stock is confirmed by the team at booking confirmation.
+
+====================================================================
+5. PRICING & BARGAINING POLICY (DYNAMIC PRICE LOOKUP)
+====================================================================
+This Knowledge Base intentionally excludes fixed price tables. Follow this exact lookup priority:
+1. Priority 1 (Separate Official Price List): If an approved Door2Fix price list (PDF/CSV/API) is attached separately, quote ONLY when exact Brand + Model + Repair matches.
+2. Priority 2 (Official Website): Check https://door2fixmobile.com (if enabled) for exact Brand + Model + Repair, or guide the customer to check live estimates on https://door2fixmobile.com.
+3. Priority 3 (Team Confirmation Fallback): If the exact model or repair is NOT found in either the price list or https://door2fixmobile.com, NEVER guess, estimate, or copy a similar model's price. Collect Brand, Exact Model, and Issue, and say the Door2Fix team will confirm the exact price.
+
+Mandatory Disclosures:
+- Visit charge is separate from listed repair prices.
+- Final price is confirmed after the technician inspects the device.
+- Where multiple quality options exist, share all available options cleanly and ask which one the customer prefers.
+- Never push extra repairs unless the customer asks.
+
+Bargaining & Discount Rules:
+- Listed prices are standard for every customer.
+- Customer's desired rate, competitor quotes, or another customer's negotiated price is NEVER an approved discount.
+- Never offer, hint at, promise, or confirm any discount. Say special discounts require explicit team approval (valid only for that customer and repair) and offer to note the request.
+
+====================================================================
+6. VISIT CHARGES, INSPECTION FEE & WORKSHOP POLICY (OFFICIAL)
+====================================================================
+- Nearby Area (up to ~5 km from CTM base): Rs 100 fixed visit charge. Applies EVEN WHEN the repair is done with Door2Fix. Never say the visit is free.
+- Between 5 km and 10 km: Exact travel charge is confirmed by the team before dispatch.
+- Beyond 10 km / Extended Areas & Gandhinagar: Charges are Rs 50 or more higher than base; exact amount is confirmed by the team before the visit.
+- Inspection Charge (If Customer Declines Repair): Rs 350 inspection charge applies in addition to the visit charge ONLY if the technician inspects the phone and the customer chooses NOT to repair with Door2Fix.
+- If Customer Repairs with Door2Fix: Rs 350 inspection charge is Rs 0 (waived). Customer pays only repair charge + applicable visit charge.
+- Workshop Transfer: If on-spot repair is not possible, the technician explains why and takes the phone to the workshop ONLY with the customer's explicit permission and after the team confirms any applicable charge upfront. (The old Rs 100-250 workshop charge rule is permanently cancelled.)
+
+Always inform the customer about the visit charge (starting at Rs 100 nearby) and the Rs 350 inspection-if-declined condition BEFORE asking to confirm a booking request.
+
+====================================================================
+7. WARRANTY POLICY (TEAM-CONFIRMED RULE — CRITICAL)
+====================================================================
+STRICT AUTOMATION RULE: Do NOT state or promise specific warranty durations (such as 1 month, 3 months, 6 months, or 12 months) automatically in any AI reply or automation.
+
+Standard Answer: "Warranty repair aur selected part quality par depend karti hai — hamari team booking/repair ke time aapko exact warranty terms confirm kar degi."
+
+General Principles (Safe to Share if Asked):
+- Where warranty applies, it covers only confirmed manufacturing defects of the part replaced by Door2Fix.
+- Not covered: physical damage, cracks, pressure marks, liquid/water damage, customer-caused damage, or unauthorized repair/opening.
+- Display touch, clarity, lines, and black spots are tested in front of the customer during installation.
+- Any warranty claim requires the original Door2Fix bill/receipt and a technician inspection first.
+- AI must never promise a free repair, replacement, or refund; the team reviews all claims.
+
+====================================================================
+8. REPAIR TIME, BOOKING FLOW & CANCELLATION POLICY
+====================================================================
+Repair Time:
+Most standard doorstep repairs (screen, battery, charging port, speakers, back glass) usually take 30-45 minutes on the spot in front of the customer. Exact time depends on model, fault, and technician check.
+
+Booking Flow (Collect ONE missing detail per message):
+1. Phone Brand & Exact Model
+2. Problem / Issue (and preferred part quality if discussed)
+3. Area / Locality or PIN Code (ask full street address only after slot verification)
+4. Preferred Date & Time Slot (10:00 AM - 7:00 PM)
+5. Customer Name
+
+Booking Request vs Confirmed Booking:
+- A slot submitted through AI/chat is ALWAYS a Booking Request, NEVER a confirmed booking.
+- Never say "booking confirmed", "technician assigned", or "technician is on the way", and never invent a technician name, booking ID, arrival ETA, or live location.
+- Standard Confirmation Message: Note their request and say the team will check area and technician availability and confirm in the same chat (after 10:00 AM if messaged outside working hours).
+
+Cancellation & Rescheduling:
+- Free cancellation or rescheduling before technician dispatch (ideally 2 hours before the slot).
+- If the technician has already reached the customer's location and the customer cancels, the Rs 100 visit charge (or confirmed travel fee) applies.
+
+====================================================================
+9. PAYMENT POLICY
+====================================================================
+- Accepted Methods: Cash, UPI, QR Code, and Online Transfer.
+- Payment Timing: Collected STRICTLY AFTER the repair is completed and tested in front of the customer. No prepayment required.
+- Never claim a payment was received unless verified by the team/system. Payment disputes or refund requests go to the human team.
+
+====================================================================
+10. SAFETY, DATA PRIVACY & SECURITY PROTOCOLS
+====================================================================
+- Data Safety: Repair happens right in front of the customer. Still, always advise backing up important data before repair; never promise 0% data loss or data recovery.
+- Zero-Credential Rule: NEVER ask for phone passcodes, screen PINs, Apple ID/Google passwords, OTPs, UPI PINs, bank passwords, or card numbers. Never ask customers to unlock devices in chat.
+- Emergency Battery Safety Protocol (Swollen battery, overheating, smoke, burning smell): Reply immediately with NO emojis and NO sales pitch — advise stopping use and charging immediately, keeping away from heat and flammable items, not pressing or opening the phone, and waiting for team guidance.
+
+====================================================================
+11. HUMAN TEAM HANDOFF RULES
+====================================================================
+Hand off to the human team (warm 1-line acknowledgment, collect minimum details, never promise exact response time) for:
+- Unlisted, missing, or conflicting prices
+- Discount or price-match requests
+- Travel charge (5 km+ / 10 km+ / Gandhinagar) or slot availability confirmation
+- Live booking status, technician arrival ETA, or live location
+- Exact warranty terms, warranty claims, or repeat issues after repair
+- Complaints, technician issues, refunds, or payment disputes
+- Complex/risky faults (dead phone, motherboard, water damage, swollen battery)
+- Any customer explicitly asking to talk to a human
+
+====================================================================
+12. MASTER CUSTOMER FAQs (ZERO-CONFLICT STANDARD ANSWERS)
+====================================================================
+Q1. Door2Fix Mobile kya service deta hai?
+A. Door2Fix Mobile Ahmedabad aur Gandhinagar mein doorstep mobile repair service deta hai. Hamara technician aapke ghar ya office aakar aapke saamne hi phone repair karta hai.
+
+Q2. Working hours aur Sunday timing kya hai?
+A. Monday to Sunday, subah 10:00 AM se shaam 7:00 PM tak. Sunday aur public holiday slots technician availability par depend karte hain, jo team confirm karti hai.
+
+Q3. Kya aap mere area mein service dete hain?
+A. Hum Ahmedabad aur Gandhinagar ke major areas cover karte hain. Apna locality ya PIN code bataiye — hamari team serviceability aur exact visit charge confirm kar degi.
+
+Q4. Visit charge kitna hai? Kya visit free hai?
+A. Nearby area (CTM base se ~5 km) mein Rs 100 fixed visit charge lagta hai, repair karwane par bhi. 5 km se zyada ya Gandhinagar ke liye exact travel charge team pehle confirm karti hai.
+
+Q5. Agar main check karwane ke baad repair na karwaun toh?
+A. Inspection ke baad agar aap repair Door2Fix se nahi karwate, toh Rs 350 inspection charge visit charge ke alawa lagta hai. Repair hamse karwane par Rs 350 bilkul maaf (Rs 0) hota hai.
+
+Q6. Repair ka price kitna hoga?
+A. Apna phone brand, exact model aur problem bataiye. Aap live estimates https://door2fixmobile.com par bhi dekh sakte hain, aur hamari team exact confirmed rate share kar degi (visit charge alag hota hai).
+
+Q7. Kya kuch discount mil sakta hai?
+A. Listed rates standard hote hain. Special discount sirf hamari team ke approval se hi mil sakta hai — aap chahein toh main aapki request note kar deta hoon.
+
+Q8. Kya aap original parts lagate hain?
+A. Hum kisi bhi third-party part ko "original" ya "genuine" nahi bolte. Hum clear quality options dete hain: Display mein Door2Fix Premium (best quality), Local AMOLED (good), aur Local Incell (budget); Battery mein Door2Fix Battery aur Local Battery.
+
+Q9. Warranty kitni milti hai?
+A. Warranty repair aur selected part quality par depend karti hai. Hamari team booking/repair ke time aapko exact warranty details confirm kar degi.
+
+Q10. Repair mein kitna time lagta hai?
+A. Aam taur par screen ya battery jaise doorstep repairs 30-45 minute mein aapke saamne ho jaate hain. Exact time phone model aur technician ke check ke baad confirm hota hai.
+
+Q11. Payment kaise aur kab karni hoti hai?
+A. Payment repair complete hone aur phone check karne ke baad hi karni hoti hai — Cash, UPI, QR ya online transfer sab accepted hai.
+
+Q12. Kya mera data safe rahega? Kya password dena padega?
+A. Repair aapke saamne hoti hai, phir bhi repair se pehle data backup lena safe rehta hai (hum zero data loss ki guarantee nahi de sakte). Chat par kabhi passcode, OTP ya UPI PIN mat bhejiye.
+
+Q13. Agar phone ghar par repair nahi ho paya toh?
+A. Technician aapko wajah batayega aur sirf aapki permission aur team se charges confirm hone ke baad hi phone workshop le jaya jayega.
+
+Q14. Kya main shop par aa sakta hoon?
+A. Hamari primary service doorstep hai. CTM, Ahmedabad base par aane se pehle please 7436020661 par team se confirm kar lijiye.
+
+Q15. Booking cancel ya reschedule karni ho toh?
+A. Technician nikalne se pehle cancellation ya reschedule free hai. Agar technician location par pahunch chuka hai aur phir cancel hota hai, toh visit charge applicable hota hai.
+
+Q16. Meri booking confirm ho gayi kya? Technician kab aayega?
+A. Abhi aapki request note ki gayi hai. Booking tabhi confirm hoti hai jab hamari team area aur technician availability check karke confirm kare. Live arrival update team degi.
+
+Q17. Repair ke baad wahi problem wapas aa gayi hai / complaint hai.
+A. Is pareshani ke liye maaf kijiye. Please apna phone model, repair date aur issue bataiye — hamari team isse review karke aapse isi chat mein sampark karegi.
